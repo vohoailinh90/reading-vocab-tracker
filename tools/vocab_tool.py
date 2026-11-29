@@ -32,6 +32,7 @@ VOCAB_FIELDS = [
     "term",
     "reading",
     "meaning_vi",
+    "meaning_ja",
     "register",
     "spoken_equivalent",
     "example",
@@ -64,6 +65,7 @@ VOCAB_LABELS = {
     "term": "từ vựng",
     "reading": "cách đọc",
     "meaning_vi": "nghĩa tiếng Việt",
+    "meaning_ja": "nghĩa tiếng Nhật",
     "register": "văn nói/văn viết",
     "spoken_equivalent": "cụm văn nói tương đương",
     "example": "ví dụ",
@@ -94,6 +96,7 @@ COLUMN_WIDTHS = {
     "term": 26,
     "reading": 22,
     "meaning_vi": 34,
+    "meaning_ja": 34,
     "register": 18,
     "spoken_equivalent": 26,
     "example": 44,
@@ -380,6 +383,7 @@ def cmd_add(args, cfg) -> int:
         "term": args.term.strip(),
         "reading": args.reading,
         "meaning_vi": args.meaning,
+        "meaning_ja": args.meaning_ja,
         "register": args.register,
         "spoken_equivalent": args.spoken,
         "example": args.example,
@@ -466,7 +470,8 @@ def cmd_list(args, cfg) -> int:
         for row in rows:
             suffix = f"  [{row['source']}]" if row.get("source") else ""
             reading = f" {row['reading']}" if row.get("reading") else ""
-            print(f"  {row['id']:>4}  {row['term']}{reading} = {row['meaning_vi']}{suffix}")
+            ja = f" / {row['meaning_ja']}" if row.get("meaning_ja") else ""
+            print(f"  {row['id']:>4}  {row['term']}{reading} = {row['meaning_vi']}{ja}{suffix}")
         total += len(rows)
     if total == 0:
         print("chưa có từ nào khớp.")
@@ -772,6 +777,8 @@ def build_parser() -> argparse.ArgumentParser:
     add.add_argument("--lang", choices=("auto", *LANGS), default="auto")
     add.add_argument("--reading", default="", help="IPA (Anh) hoặc kana (Nhật)")
     add.add_argument("--meaning", default="", help="nghĩa tiếng Việt")
+    add.add_argument("--meaning-ja", dest="meaning_ja", default="",
+                     help="bản dịch / nghĩa tiếng Nhật (kèm cách đọc kana)")
     add.add_argument("--register", default="", help="văn nói / văn viết / trung tính")
     add.add_argument("--spoken", default="", help="cụm văn nói tương đương")
     add.add_argument("--example", default="", help="câu ví dụ")
@@ -863,6 +870,11 @@ _register_synonyms(
     "meaning_vi", "meaning", "translation", "vietnamese", "nghĩa", "nghia",
     "nghĩa tiếng việt", "nghia tieng viet", "ý nghĩa", "y nghia", "dịch", "dich",
     "意味",
+)
+_register_synonyms(
+    "meaning_ja", "meaning_ja", "meaning ja", "japanese meaning", "nghĩa tiếng nhật",
+    "nghia tieng nhat", "dịch tiếng nhật", "dich tieng nhat", "nghĩa nhật", "nghia nhat",
+    "日本語訳", "和訳", "意味（日本語）",
 )
 _register_synonyms(
     "register", "register", "style", "formality", "văn nói/văn viết",

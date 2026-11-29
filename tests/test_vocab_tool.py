@@ -433,3 +433,78 @@ def test_sync_pushes_to_remote(git_repo: Path) -> None:
         capture_output=True, text=True, check=True,
     ).stdout
     assert "vocab: muội than" in log
+
+
+def test_schema_has_meaning_ja_after_meaning_vi() -> None:
+    fields = vocab_tool.VOCAB_FIELDS
+    assert "meaning_ja" in fields
+    assert fields.index("meaning_ja") == fields.index("meaning_vi") + 1
+
+
+def test_add_stores_japanese_meaning(workspace: Path) -> None:
+    assert run(workspace, "add", "--term", "flee the scene",
+               "--meaning", "trốn khỏi hiện trường",
+               "--meaning-ja", "現場から逃走する（げんばからとうそうする）",
+               "--lang", "en", "--no-build") == 0
+
+    rows = read_csv(workspace, "vocabulary.en.csv")
+    assert rows[0]["meaning_vi"] == "trốn khỏi hiện trường"
+    assert rows[0]["meaning_ja"] == "現場から逃走する（げんばからとうそうする）"
+
+
+def test_update_without_meaning_ja_keeps_existing_japanese(workspace: Path) -> None:
+    run(workspace, "add", "--term", "standoff", "--meaning", "thế bế tắc",
+        "--meaning-ja", "膠着状態", "--lang", "en", "--no-build")
+    run(workspace, "add", "--term", "standoff", "--meaning", "thế đối đầu bế tắc",
+        "--lang", "en", "--no-build")
+
+    rows = read_csv(workspace, "vocabulary.en.csv")
+    assert len(rows) == 1
+    assert rows[0]["meaning_vi"] == "thế đối đầu bế tắc"
+    assert rows[0]["meaning_ja"] == "膠着状態"
+
+
+def test_batch_accepts_meaning_ja(workspace: Path, tmp_path: Path) -> None:
+    batch = tmp_path / "batch.json"
+    batch.write_text(
+        json.dumps([{"term": "precaution", "meaning_vi": "biện pháp phòng ngừa",
+                     "meaning_ja": "予防措置（よぼうそち）"}]),
+        encoding="utf-8",
+    )
+    assert run(workspace, "add-batch", str(batch), "--no-build") == 0
+
+    rows = read_csv(workspace, "vocabulary.en.csv")
+    assert rows[0]["meaning_ja"] == "予防措置（よぼうそち）"
+
+
+def test_import_maps_japanese_meaning_header(workspace: Path, tmp_path: Path) -> None:
+    legacy = tmp_path / "legacy_ja.xlsx"
+    workbook = Workbook()
+    sheet = workbook.active
+    sheet.title = "Tu vung"
+    sheet.append(["Từ vựng", "Nghĩa tiếng Việt", "Nghĩa tiếng Nhật"])
+    sheet.append(["barricade", "chặn bằng rào chắn", "バリケードで封鎖する"])
+    workbook.save(legacy)
+
+    assert run(workspace, "import", "--path", str(legacy)) == 0
+
+    en = read_csv(workspace, "vocabulary.en.csv")
+    assert en[0]["meaning_ja"] == "バリケードで封鎖する"
+
+
+def test_old_csv_without_column_gets_header_upgraded(workspace: Path) -> None:
+    """CSV cũ (không có meaning_ja) vẫn đọc được; lần ghi kế tiếp thêm cột rỗng."""
+    data_dir = Path(json.loads(workspace.read_text(encoding="utf-8"))["data_dir"])
+    data_dir.mkdir(parents=True, exist_ok=True)
+    old_fields = [f for f in vocab_tool.VOCAB_FIELDS if f != "meaning_ja"]
+    with (data_dir / "vocabulary.en.csv").open("w", encoding="utf-8", newline="") as handle:
+        handle.write(",".join(old_fields) + "\n")
+        handle.write("1,2026-11-29,whatever,/wɒtˈɛvə/,bất cứ thứ gì,trung tính,,,,,,,\n")
+
+    assert run(workspace, "add", "--term", "bring about", "--meaning", "gây ra",
+               "--lang", "en", "--no-build") == 0
+
+    rows = read_csv(workspace, "vocabulary.en.csv")
+    assert [row["term"] for row in rows] == ["whatever", "bring about"]
+    header = (data_dir / "vocabulary.en.csv").read_text(encoding="utf-8").splitlines()[0]
+    assert header.split(",") == vocab_tool.VOCAB_FIELDS
