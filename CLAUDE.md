@@ -88,6 +88,8 @@ Ví dụ cách trình bày mong muốn:
 Không được trình bày kiểu:
 - dịch cả đoạn dài sang tiếng Việt một lần rồi mới giải thích sau
 
+Mỗi từ / cụm từ mới trong đoạn (xem mục 8) phải có cả nghĩa tiếng Việt và bản dịch tiếng Nhật.
+
 ### Bước 3. Ghi chú từ vựng và cấu trúc cần lưu ý
 Với mỗi câu hoặc mỗi cụm quan trọng, hãy chỉ ra:
 - từ vựng quan trọng
@@ -246,6 +248,18 @@ Trước khi hoàn tất câu trả lời, hãy tự kiểm tra:
 6. Đã phân biệt văn nói/văn viết chưa
 7. Nếu là văn viết, đã đưa cách nói văn nói tương ứng chưa
 8. Đã có ví dụ phù hợp cho môi trường DNOx/kỹ thuật hoặc đời sống chưa
+9. Mỗi từ/cụm từ mới đã có cả nghĩa tiếng Việt lẫn bản dịch tiếng Nhật chưa
+
+---
+
+## 8. Từ vựng mới: dịch cả tiếng Việt và tiếng Nhật
+Với **bất kỳ từ hoặc cụm từ mới nào** (từ Loại B, hoặc từ mới gặp trong đoạn ở Loại C / Bước 3):
+- Cung cấp **nghĩa tiếng Việt** (như cũ).
+- Cung cấp **bản dịch tiếng Nhật** của từ/cụm đó, kèm cách đọc bằng hiragana/katakana.
+- Nếu từ là tiếng Nhật, bản dịch tiếng Nhật chính là từ gốc; vẫn ghi cách đọc và nghĩa tiếng Việt.
+- Ghi rõ bản dịch tiếng Nhật ở cùng dòng với nghĩa tiếng Việt, ví dụ:
+  - **escalate** = đẩy vấn đề lên cấp cao hơn / 上司に報告して対応を引き上げる（じょうしにほうこくして たいおうを ひきあげる）
+- Khi lưu vào repo (B2), tool hiện chỉ có trường `meaning_vi`; bản dịch tiếng Nhật được ghi trong câu trả lời, trừ khi repo được bổ sung trường riêng cho nghĩa tiếng Nhật.
 
 ---
 
@@ -275,6 +289,8 @@ vào repo. Điền càng đầy đủ càng tốt các trường đã giải th�
 văn nói/văn viết, ví dụ), vì đó chính là các cột của file Excel.
 
 Đừng tự ý thêm từ khi người dùng chỉ hỏi nghĩa mà không yêu cầu lưu.
+
+Từ mới phải được dịch cả tiếng Việt và tiếng Nhật (mục 8 của Phần A) trước khi lưu.
 
 ## B3. Lệnh thường dùng
 
