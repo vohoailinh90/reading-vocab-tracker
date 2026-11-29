@@ -26,3 +26,46 @@ id,added_at,term,reading,meaning_vi,register,spoken_equivalent,example,example_v
 25,2026-11-29,make that happen,/meɪk ðæt ˈhæpən/,"biến điều đó thành hiện thực, làm cho điều đó xảy ra",văn nói,,"We promised a fix by Friday, so now we have to make that happen.","Chúng tôi đã hứa có bản sửa trước thứ Sáu, nên giờ phải biến điều đó thành hiện thực.",Đoạn đọc sách (đàm phán con tin),,"đọc sách,đàm phán,công việc",
 26,2026-11-29,implementation phase,/ˌɪmplɪmenˈteɪʃən feɪz/,"giai đoạn triển khai, đưa kế hoạch đã có vào thực tế",văn viết,putting it into practice,"The design is done, but the implementation phase of the new DNOx control logic is where we're struggling.","Thiết kế đã xong, nhưng giai đoạn triển khai logic điều khiển DNOx mới mới là chỗ chúng tôi đang vật lộn.",Đoạn đọc sách (đàm phán con tin),,"đọc sách,đàm phán,công việc",
 27,2026-11-29,very often,/ˈveri ˈɒfən/,"rất thường khi, thường thì",trung tính,,"Very often, actually doing it is the hardest part.",Thường thì chính việc làm nó lại là phần khó nhất.,Đoạn đọc sách (đàm phán con tin),,"đọc sách,đàm phán",
+28,2026-11-29,laughably simple,,Đơn giản đến mức buồn cười,trung tính,,,,Ch.2 Mirroring,,,Nhấn mạnh sự đơn giản đến ngạc nhiên
+29,2026-11-29,skill set,,Bộ kỹ năng,chuyên nghiệp,,,,Ch.2 Mirroring,,,"Rất phổ biến trong CV, họp kỹ thuật"
+30,2026-11-29,uncannily effective,,"Hiệu quả một cách kỳ lạ, khó giải thích",văn viết,,,,Ch.2 Mirroring,,,Mạnh hơn 'surprisingly effective'
+31,2026-11-29,trigger (v),,"Kích hoạt, khởi động phản ứng",trung tính,,,,Ch.2 Mirroring,,,trigger a response / trigger a review
+32,2026-11-29,counterpart,,"Người đối diện, đối tác đàm phán",chuyên nghiệp,,,,Ch.2 Mirroring,,,Không mang nghĩa tiêu cực — người bên kia bàn đàm phán
+33,2026-11-29,inevitably,,"Không thể tránh khỏi, tất yếu",trung tính,,,,Ch.2 Mirroring,,,"Dùng để nhấn mạnh trong báo cáo, thuyết phục"
+34,2026-11-29,elaborate on,,"Giải thích thêm, mở rộng về",trung tính,,,,Ch.2 Mirroring,,,'Could you elaborate on that?' = Bạn có thể nói thêm không?
+35,2026-11-29,positive reinforcement,,"Củng cố tích cực (khen ngợi, khích lệ)",chuyên ngành,,,,Ch.2 Mirroring,,,Thuật ngữ tâm lý học hành vi
+36,2026-11-29,lavish praise on sb,,Khen ngợi ai không tiếc lời,văn viết,,,,Ch.2 Mirroring,,,lavish attention / lavish compliments
+37,2026-11-29,in response to,,"Để phản hồi lại, để đáp lại",trung tính,,,,Ch.2 Mirroring,,,'In response to your request...' — hay dùng trong email
+38,2026-11-29,simply by + V-ing,,Đơn giản chỉ bằng cách...,trung tính,,,,Ch.2 Mirroring,,,Nhấn mạnh giải pháp đơn giản nhưng hiệu quả
+39,2026-11-29,mirror (v),,Thực hiện kỹ thuật phản chiếu,chuyên ngành,,,,Ch.2 Mirroring,,,to mirror someone = lặp lại 1-3 từ cuối của họ
+40,2026-11-29,stunning,,"Đáng kinh ngạc, choáng ngợp",trung tính,,,,Ch.2 Mirroring,,,Mạnh hơn surprising. Văn báo cáo: remarkable / significant
+41,2026-11-29,hit someone with something,,Bất ngờ tung ra điều gì đó,văn nói,,,,Ch.2 Mirroring,,,'Hit him with the numbers' = đưa thẳng số liệu ra
+42,2026-11-29,be on to someone,,Đã phát hiện / theo dõi ai đó,văn nói,,,,Ch.2 Mirroring,,,'You're on to something' = bạn đang đi đúng hướng
+43,2026-11-29,let on,,"Để lộ, tiết lộ phản ứng/thông tin",văn nói,,,,Ch.2 Mirroring,,,'Don't let on that you know' = Đừng để lộ ra là mình biết
+44,2026-11-29,on my part,,"Về phía tôi, do lỗi của tôi",trung tính,,,,Ch.2 Mirroring,,,'An oversight on my part' — hay dùng khi nhận lỗi trong email
+45,2026-11-29,let it sit,,"Để yên, đừng can thiệp",văn nói,,,,Ch.2 Mirroring,,,Đừng phá vỡ khoảng lặng sau mirror
+46,2026-11-29,step all over something,,Tự phá hỏng hoàn toàn,văn nói,,,,Ch.2 Mirroring,,,'Step all over her idea' = phủ nhận hoàn toàn ý tưởng
+47,2026-11-29,take it back,,Rút lại lời nói,trung tính,,,,Ch.2 Mirroring,,,'I wish I could take back what I said'
+48,2026-11-29,bone-headed,,"Ngu ngốc, thiếu suy nghĩ",văn nói,,,,Ch.2 Mirroring,,,Văn viết: foolish / ill-considered / poorly thought-out
+49,2026-11-29,dodge,,"Né tránh, lách qua",trung tính,,,,Ch.2 Mirroring,,,dodge a question / dodge responsibility
+50,2026-11-29,nevertheless,,"Tuy nhiên, dù vậy",văn viết,,,,Ch.2 Mirroring,,,Văn nói: 'but still' / 'even so'
+51,2026-11-29,rattled,,"Bị lung lay, mất bình tĩnh",trung tính,,,,Ch.2 Mirroring,,,Khác flustered: vẫn còn nói được nhưng bị xáo trộn tâm lý
+52,2026-11-29,up until,,Cho đến tận,trung tính,,,,Ch.2 Mirroring,,,Nhấn mạnh hơn 'until'
+53,2026-11-29,a way out,,Lối thoát,trung tính,,,,Ch.2 Mirroring,,,'We need to find a way out of this situation'
+54,2026-11-29,do-over button,,Nút làm lại từ đầu (ẩn dụ),văn nói,,,,Ch.2 Mirroring,,,Như bấm restart trong game
+55,2026-11-29,compose oneself,,"Lấy lại bình tĩnh, tự trấn tĩnh",trung tính,,,,Ch.2 Mirroring,,,Trang trọng hơn 'calm down'
+56,2026-11-29,end up + V-ing,,Cuối cùng dẫn đến kết quả là,trung tính,,,,Ch.2 Mirroring,,,'We ended up extending the deadline'
+57,2026-11-29,blurt out,,Buột miệng nói ra,trung tính,,,,Ch.2 Mirroring,,,Nói những điều không có ý định nói vì bị áp lực tâm lý
+58,2026-11-29,flustered,,"Hoảng loạn, luống cuống, mất bình tĩnh hoàn toàn",trung tính,,,,Ch.2 Mirroring,,,Mạnh hơn rattled: không còn hoạt động hiệu quả được nữa
+59,2026-11-29,accomplice,,"Đồng bọn, đồng phạm",văn viết,,,,Ch.2 Mirroring,,,Văn nói: partner / sidekick
+60,2026-11-29,hear from someone,,Nhận được liên lạc từ ai đó,trung tính,,,,Ch.2 Mirroring,,,Khác 'hear about': hear from = nhận liên lạc trực tiếp
+61,2026-11-29,all along,,"Suốt từ đầu, ngay từ đầu",trung tính,,,,Ch.2 Mirroring,,,'I knew it all along' = Tôi đã biết từ đầu rồi
+62,2026-11-29,get a good read on,,"Nắm bắt được, đọc hiểu chính xác",văn nói,,,,Ch.2 Mirroring,,,'I can't get a good read on what they really want'
+63,2026-11-29,unwitting,,"Vô tình, không biết",văn viết,,,,Ch.2 Mirroring,,,Văn nói: without knowing / without realizing
+64,2026-11-29,be in the loop,,Được cập nhật thông tin,trung tính,,,,Ch.2 Mirroring,,,'Keep me in the loop' = Cập nhật cho tôi với nhé
+65,2026-11-29,stalemate,,"Thế bế tắc, không bên nào tiến được",văn viết,,,,Ch.2 Mirroring,,,Gốc từ cờ vua. 'The negotiation reached a stalemate'
+66,2026-11-29,drag on,,"Kéo dài lê thê, dây dưa mãi",trung tính,,,,Ch.2 Mirroring,,,'The meeting dragged on for three hours'
+67,2026-11-29,keep + V-ing,,"Cứ tiếp tục làm gì, liên tục",trung tính,,,,Ch.2 Mirroring,,,'He kept asking the same question'
+68,2026-11-29,somewhat,,"Phần nào, ở một mức độ nào đó",trung tính,,,,Ch.2 Mirroring,,,Thêm sắc thái không chắc chắn tuyệt đối
+69,2026-11-29,running through one's head,,"Đang nghĩ đến, chạy qua trong đầu",văn nói,,,,Ch.2 Mirroring,,,'What's running through your head right now?'
+70,2026-11-29,critical (= important),,"Quan trọng, then chốt",trung tính,,,,Ch.2 Mirroring,,,Phân biệt với 'critical' = nguy cấp
